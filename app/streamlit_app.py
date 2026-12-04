@@ -4,7 +4,7 @@ The page is the Flask dashboard's own frontend (IIRS/Carbon_Stocks/carbon_projec
 frontend), served without a Flask server: the pipeline results are embedded in the
 page, and frontend/static/static_api.js answers every /api/* request from them with
 the same JSON the Flask backend returns. Nothing here computes a number; it shows
-what IIRS/Scrpit/02_carbon_pipeline.ipynb wrote to IIRS/Carbon_Stocks/results/.
+what IIRS/Scripts/02_carbon_pipeline.ipynb wrote to IIRS/Carbon_Stocks/results/.
 
     streamlit run app/streamlit_app.py
 """
@@ -85,7 +85,7 @@ st.html("""<style>
 
 missing = [f for f in NEEDED if not (RESULTS / f).exists()]
 if missing:
-    st.error(f"Results not found ({', '.join(missing)}). Run IIRS/Scrpit/02_carbon_pipeline.ipynb first.")
+    st.error(f"Results not found ({', '.join(missing)}). Run IIRS/Scripts/02_carbon_pipeline.ipynb first.")
     st.stop()
 
 stamp = max((RESULTS / f).stat().st_mtime for f in NEEDED)

@@ -3,8 +3,8 @@ app.py — Ludhiana carbon dashboard backend
 ==========================================
 
 Serves the dashboard and a small JSON API. Every number it returns is read from
-what IIRS/Scrpit/02_carbon_pipeline.ipynb wrote (results/) or from the databases
-loaded from those files by IIRS/Scrpit/03_publish_databases.ipynb. Nothing here
+what IIRS/Scripts/02_carbon_pipeline.ipynb wrote (results/) or from the databases
+loaded from those files by IIRS/Scripts/03_publish_databases.ipynb. Nothing here
 contains a figure of its own.
 
 Data source, set by DB_MODE in the project .env:
@@ -67,7 +67,7 @@ class ResultsMissing(RuntimeError):
 def _read_json(name: str) -> dict:
     p = RESULTS / name
     if not p.exists():
-        raise ResultsMissing(f"{p} not found — run IIRS/Scrpit/02_carbon_pipeline.ipynb")
+        raise ResultsMissing(f"{p} not found — run IIRS/Scripts/02_carbon_pipeline.ipynb")
     return json.loads(p.read_text(encoding="utf-8"))
 
 
@@ -89,7 +89,7 @@ def _cells():
         df["WKT"] = [f"MULTIPOLYGON ((({a!r} {b!r},{a!r} {d!r},{c!r} {d!r},{c!r} {b!r},{a!r} {b!r})))"
                      for a, b, c, d in zip(x0.tolist(), y0.tolist(), (x0 + step).tolist(), (y0 + step).tolist())]
     else:
-        raise ResultsMissing(f"{p} not found — run IIRS/Scrpit/02_carbon_pipeline.ipynb")
+        raise ResultsMissing(f"{p} not found — run IIRS/Scripts/02_carbon_pipeline.ipynb")
     return df.sort_values("cell_id", kind="stable").reset_index(drop=True)
 
 
@@ -244,7 +244,7 @@ def _check_postgres():
         cur.execute("SELECT column_name FROM information_schema.columns WHERE table_name = 'grid_cells'")
         have = {r[0] for r in cur.fetchall()}
         if not have:
-            return "connected, but table grid_cells is missing: run IIRS/Scrpit/03_publish_databases.ipynb"
+            return "connected, but table grid_cells is missing: run IIRS/Scripts/03_publish_databases.ipynb"
         need = {c.strip() for c in CELL_COLS.split(",")} | {"geom"}
         missing = sorted(need - have)
         if missing:

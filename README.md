@@ -41,7 +41,7 @@ A 250 m satellite-and-soil census of the whole district, with machine learning, 
 - **Honest validation** — models are tested on held-out map blocks, so neighbouring cells never leak answers; 90% prediction intervals are checked (93% / 89% coverage).
 - **Independent cross-checks** — MODIS productivity is tested against reported crop yields (IPCC 2019) and a crop light-use-efficiency model built from Sentinel-2 and ERA5.
 - **Uncertainty shown, not hidden** — SoilGrids' own quantiles, two district boundaries and two routes to a soil stock.
-- **Full data stack** — Earth Engine → notebooks → PostGIS + MongoDB → Flask API → dashboard, with 51 automated tests.
+- **Full data stack** — Earth Engine → notebooks → PostGIS + MongoDB → Flask API → dashboard, with 50 automated tests.
 
 ## 🛰️ Data
 
@@ -67,7 +67,7 @@ pip install -r requirements-dev.txt
 | Want to… | Do this |
 |---|---|
 | See the dashboard (no database needed) | Double-click `IIRS/Carbon_Stocks/carbon_project/run_dashboard.bat` → http://localhost:5000 |
-| Reproduce the results | Run the notebooks in `IIRS/Scrpit/` in order (00 needs Earth Engine access) |
+| Reproduce the results | Run the notebooks in `IIRS/Scripts/` in order (00 needs Earth Engine access) |
 | Use the databases | Copy `.env.example` to `.env`, set `DB_MODE=local` and your passwords, run `03_publish_databases.ipynb` |
 | Run the tests | `pytest tests/` |
 
@@ -97,7 +97,7 @@ IIRS/
     boundaries/       district boundaries
     v2/               Earth Engine census tables
     results/          every published number and figure
-  Scrpit/             notebooks 00–07
+  Scripts/            notebooks 00–07
 app/                  public Streamlit version of the dashboard
 docs/                 data dictionary, screenshots
 tests/                automated tests
@@ -128,4 +128,5 @@ Group project, Big Data Analytics, Indian Institute of Remote Sensing (IIRS-ISRO
 | **Kadiri Yaswanthi** | [LinkedIn](https://www.linkedin.com/in/kadiri-yaswanthi-9a632b204/) · [GitHub](https://github.com/YASWANTHI2410) |
 | **Himanshu Bhanja** | [LinkedIn](https://www.linkedin.com/in/himanshu-bhanja-70362a2bb/) |
 | **Swathi A Patil** | [LinkedIn](https://www.linkedin.com/in/swathi-a-patil-69462b3b1/) · [GitHub](https://github.com/swathipatil-analytics) |
+
 <sub>MIT licence</sub>

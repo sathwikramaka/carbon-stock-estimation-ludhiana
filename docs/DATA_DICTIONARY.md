@@ -1,8 +1,8 @@
 # Data dictionary
 
 Provenance for the original sample exports is inferred from the data and
-checked in `IIRS/Scrpit/01_data_quality.ipynb` (Q1–Q10). Census columns are
-produced by `IIRS/Scrpit/00_gee_extraction.ipynb`, whose manifest records every
+checked in `IIRS/Scripts/01_data_quality.ipynb` (Q1–Q10). Census columns are
+produced by `IIRS/Scripts/00_gee_extraction.ipynb`, whose manifest records every
 asset and parameter.
 
 ## Earth Engine sample exports (`IIRS/Carbon_Stocks/`)

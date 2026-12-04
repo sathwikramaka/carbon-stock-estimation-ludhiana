@@ -2,7 +2,7 @@
    Ludhiana carbon dashboard — main.js
 
    Every figure on the page comes from the API, which serves what
-   IIRS/Scrpit/02_carbon_pipeline.ipynb wrote to IIRS/Carbon_Stocks/results/. There are no
+   IIRS/Scripts/02_carbon_pipeline.ipynb wrote to IIRS/Carbon_Stocks/results/. There are no
    numeric fallbacks: if the API is unreachable the page shows "—"
    rather than a stale number.
 ═══════════════════════════════════════════════════════════ */

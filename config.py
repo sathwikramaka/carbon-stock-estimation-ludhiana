@@ -1,7 +1,7 @@
 """config.py — single source of truth for constants, keys, quality control and loaders.
 
 Every number that changes a published figure lives here. Notebooks import from
-this module and never re-declare a constant. See IIRS/Scrpit/01_data_quality.ipynb
+this module and never re-declare a constant. See IIRS/Scripts/01_data_quality.ipynb
 for the checks behind each rule and docs/DATA_DICTIONARY.md for column provenance.
 
     from config import (DATA, RESULTS, cell_key, cell_areas_ha, load_grid,
