@@ -25,3 +25,7 @@ desktop.ini
 # Soil Health Card download (Dataful licence; derived results only are committed)
 IIRS/Carbon_Stocks/*soil_health*
 IIRS/Carbon_Stocks/*Soil_Health*
+
+# Personal coursework report: kept local, not in Git
+project_report.md
+docs/REPORT.md
