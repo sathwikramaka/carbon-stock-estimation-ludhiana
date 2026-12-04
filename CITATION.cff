@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Carbon Stock Estimation: Ludhiana, Punjab"
+abstract: "Soil organic carbon stock and annual crop carbon fixation for every 250 m cell of Ludhiana district, with spatial block cross-validation, quantile random forest prediction intervals and coordinate-proxy diagnostics for every predictor."
+authors:
+  - family-names: "Ramaka"
+    given-names: "Sathwik"
+  - family-names: "Yaswanthi"
+    given-names: "Kadiri"
+  - family-names: "Bhanja"
+    given-names: "Himanshu"
+  - family-names: "Patil"
+    given-names: "Swathi A"
+repository-code: "https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana"
+url: "https://carbon-stock-estimation-ludhiana.streamlit.app/"
+license: MIT
+date-released: 2026-03-23
+keywords:
+  - "soil organic carbon"
+  - "carbon stock"
+  - "net primary productivity"
+  - "random forest"
+  - "spatial cross-validation"
+  - "Google Earth Engine"
+  - "Punjab"
