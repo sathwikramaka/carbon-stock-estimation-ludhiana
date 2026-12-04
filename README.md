@@ -6,7 +6,6 @@
 A 250 m satellite-and-soil census of the whole district, with machine learning, uncertainty and a live dashboard.
 
 [![Live dashboard](https://img.shields.io/badge/Live_dashboard-Open-00d4ff?style=for-the-badge&logo=streamlit&logoColor=white)](https://carbon-stock-estimation-ludhiana.streamlit.app/)
-[![Report](https://img.shields.io/badge/Full_report-Read-00ff88?style=for-the-badge&logo=readthedocs&logoColor=white)](project_report.md)
 [![Tests](https://img.shields.io/github/actions/workflow/status/sathwikramaka/carbon-stock-estimation-ludhiana/test.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/sathwikramaka/carbon-stock-estimation-ludhiana/actions)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -102,7 +101,6 @@ IIRS/
 app/                  public Streamlit version of the dashboard
 docs/                 data dictionary, screenshots
 tests/                automated tests
-project_report.md     full report
 ```
 
 </details>
@@ -118,7 +116,7 @@ The map footer shows where data came from (`data: local` or `data: files-fallbac
 
 ## ⚠️ Limitations
 
-The soil figure is a SoilGrids estimate, not checked against field samples here (the Soil Health Card table is a paid download; the notebook is ready for it). MODIS NPP misses most crop productivity in this irrigated landscape. Details in the [report](project_report.md#7-limitations).
+The soil figure is a SoilGrids estimate, not checked against field samples here (the Soil Health Card table is a paid download; the notebook is ready for it). MODIS NPP misses most crop productivity in this irrigated landscape.
 
 ## 👥 Team
 
