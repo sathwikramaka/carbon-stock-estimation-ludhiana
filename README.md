@@ -41,7 +41,7 @@ A 250 m satellite-and-soil census of the whole district, with machine learning, 
 - **Honest validation** — models are tested on held-out map blocks, so neighbouring cells never leak answers; 90% prediction intervals are checked (93% / 89% coverage).
 - **Independent cross-checks** — MODIS productivity is tested against reported crop yields (IPCC 2019) and a crop light-use-efficiency model built from Sentinel-2 and ERA5.
 - **Uncertainty shown, not hidden** — SoilGrids' own quantiles, two district boundaries and two routes to a soil stock.
-- **Full data stack** — Earth Engine → notebooks → PostGIS + MongoDB → Flask API → dashboard, with 50 automated tests.
+- **Full data stack** — Earth Engine → notebooks → PostGIS + MongoDB → Flask API → dashboard, with a pytest suite run on every push.
 
 ## 🛰️ Data
 
